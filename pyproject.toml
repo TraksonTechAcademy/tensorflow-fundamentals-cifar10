@@ -1,0 +1,6 @@
+[project]
+name = "tensorflow-fundamentals-cifar10"
+version = "0.1.0"
+description = "Clean TensorFlow/Keras CIFAR-10 training with config, logging, checkpoints (CNN + MobileNetV2 option)."
+requires-python = ">=3.10"
+authors = [{name = "Ragouguelaba Agoda Koussema"}]

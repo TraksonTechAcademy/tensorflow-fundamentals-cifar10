@@ -1,0 +1,27 @@
+seed: 42
+
+data:
+  dataset: "cifar10"
+  batch_size: 128
+  augment: true
+  val_split: 0.1
+
+model:
+  type: "cnn"              # "cnn" (baseline) | "mobilenetv2" (transfer learning)
+  cnn:
+    dropout: 0.25
+  mobilenetv2:
+    train_backbone: false  # set true to fine-tune
+    dropout: 0.2
+
+train:
+  epochs: 15
+  lr: 0.001
+  optimizer: "adam"        # adam | sgd
+  early_stopping_patience: 4
+  checkpoint_best_only: true
+
+output:
+  runs_dir: "./runs"
+  checkpoints_dir: "./checkpoints"
+  artifacts_dir: "./artifacts"
